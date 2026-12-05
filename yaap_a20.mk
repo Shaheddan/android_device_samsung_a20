@@ -7,15 +7,15 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
-# Inherit LineageOS common device config
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit YAAP common device config
+$(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 
 # Inherit device configuration
 $(call inherit-product, device/samsung/a20/device.mk)
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := a20
-PRODUCT_NAME := lineage_a20
+PRODUCT_NAME := yaap_a20
 PRODUCT_MODEL := SM-A205F
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := samsung
